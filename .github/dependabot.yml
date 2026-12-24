@@ -1,0 +1,10 @@
+# Avisa, con un PR al mes, de las versiones nuevas de lo que usan los flujos de GitHub
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      acciones:
+        patterns: ["*"]

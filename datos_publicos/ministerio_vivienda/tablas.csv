@@ -1,0 +1,8 @@
+id,nombre,frecuencia,territorio,detalle
+VDP006,Valor tasado de la vivienda,trimestral,"España, comunidades, provincias","Precio medio del metro cuadrado de la vivienda libre, según las tasaciones"
+VDP001,Alquiler de la vivienda habitual,anual,Municipios,"Alquiler mensual, superficie y número de viviendas alquiladas, según las declaraciones de la renta"
+VDP003,Compraventas de vivienda,trimestral,"España, provincias","Transacciones ante notario y su precio medio, de casas vendidas, nuevas y de segunda mano, libres y protegidas"
+VDP004,Precio del suelo urbano,trimestral,"España, comunidades, provincias","Precio medio del metro cuadrado de suelo, por tamaño del municipio"
+VDP002,Parque de viviendas,anual,Provincias,"Cuántas viviendas hay: principales y no principales, secundarias o vacías"
+VDP005,Viviendas iniciadas y terminadas,mensual,Provincias,"Obra nueva y construcción de vivienda libre y protegida"
+VDP007,Vivienda protegida y rehabilitación,mensual,Provincias,"Solicitudes, calificaciones y aprobaciones de vivienda protegida (VPO) y de ayudas para rehabilitar"

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "datos-publicos"
+version = "0.17.0"
+description = "Acceso sencillo a datos públicos desde Python, del INE, Eurostat, el Banco de España y otros"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Víctor González Ballesteros"}]
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "requests", "openpyxl"]
+
+[project.urls]
+Repositorio = "https://github.com/uveictor/datos-publicos"
+"Página web" = "https://uveictor.github.io/datos-publicos/"
+
+[project.optional-dependencies]
+dev = ["pytest", "beautifulsoup4"]
+mcp = ["mcp>=2"]
+mapas = ["geopandas>=1.0", "matplotlib"]
+pagina = ["pytest-playwright"]
+
+[tool.setuptools.packages.find]
+include = ["datos_publicos*"]
+
+[tool.setuptools.package-data]
+"datos_publicos.banco_espana" = ["*.csv"]
+"datos_publicos.comun" = ["*.csv"]
+"datos_publicos.ine" = ["catalogo/*.csv", "catalogo/*.csv.gz"]
+"datos_publicos.eurostat" = ["*.csv"]
+"datos_publicos.ministerio_vivienda" = ["*.csv"]
+"datos_publicos.temas" = ["*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["real: hace peticiones reales a las fuentes",
+           "pagina: abre la página web en un navegador"]
+addopts = "-m 'not real and not pagina'"
+
+[tool.ruff]
+line-length = 100
+lint.select = ["E", "F", "W", "I"]

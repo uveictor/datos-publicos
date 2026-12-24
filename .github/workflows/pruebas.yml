@@ -1,0 +1,30 @@
+# Las pruebas rápidas, sin internet, en cada cambio
+name: Pruebas
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        include:
+          # El Python más antiguo que vale, y sin mapas, que son opcionales
+          - {python: "3.10", extras: "dev"}
+          - {python: "3.13", extras: "dev,mapas"}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e ".[${{ matrix.extras }}]" ruff
+      - run: ruff check datos_publicos tests servidor_mcp
+      - run: pytest -q

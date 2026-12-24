@@ -1,0 +1,73 @@
+nivel,codigo,nombre,nuts
+pais,00,España,ES
+comunidad,01,Andalucía,ES61
+comunidad,02,Aragón,ES24
+comunidad,03,"Asturias, Principado de",ES12
+comunidad,04,"Balears, Illes",ES53
+comunidad,05,Canarias,ES70
+comunidad,06,Cantabria,ES13
+comunidad,07,Castilla y León,ES41
+comunidad,08,Castilla - La Mancha,ES42
+comunidad,09,Cataluña,ES51
+comunidad,10,Comunitat Valenciana,ES52
+comunidad,11,Extremadura,ES43
+comunidad,12,Galicia,ES11
+comunidad,13,"Madrid, Comunidad de",ES30
+comunidad,14,"Murcia, Región de",ES62
+comunidad,15,"Navarra, Comunidad Foral de",ES22
+comunidad,16,País Vasco,ES21
+comunidad,17,"Rioja, La",ES23
+comunidad,18,Ceuta,ES63
+comunidad,19,Melilla,ES64
+provincia,01,Araba/Álava,ES211
+provincia,02,Albacete,ES421
+provincia,03,Alicante/Alacant,ES521
+provincia,04,Almería,ES611
+provincia,05,Ávila,ES411
+provincia,06,Badajoz,ES431
+provincia,07,"Balears, Illes",
+provincia,08,Barcelona,ES511
+provincia,09,Burgos,ES412
+provincia,10,Cáceres,ES432
+provincia,11,Cádiz,ES612
+provincia,12,Castellón/Castelló,ES522
+provincia,13,Ciudad Real,ES422
+provincia,14,Córdoba,ES613
+provincia,15,"Coruña, A",ES111
+provincia,16,Cuenca,ES423
+provincia,17,Girona,ES512
+provincia,18,Granada,ES614
+provincia,19,Guadalajara,ES424
+provincia,20,Gipuzkoa,ES212
+provincia,21,Huelva,ES615
+provincia,22,Huesca,ES241
+provincia,23,Jaén,ES616
+provincia,24,León,ES413
+provincia,25,Lleida,ES513
+provincia,26,"Rioja, La",ES230
+provincia,27,Lugo,ES112
+provincia,28,Madrid,ES300
+provincia,29,Málaga,ES617
+provincia,30,Murcia,ES620
+provincia,31,Navarra,ES220
+provincia,32,Ourense,ES113
+provincia,33,Asturias,ES120
+provincia,34,Palencia,ES414
+provincia,35,"Palmas, Las",
+provincia,36,Pontevedra,ES114
+provincia,37,Salamanca,ES415
+provincia,38,Santa Cruz de Tenerife,
+provincia,39,Cantabria,ES130
+provincia,40,Segovia,ES416
+provincia,41,Sevilla,ES618
+provincia,42,Soria,ES417
+provincia,43,Tarragona,ES514
+provincia,44,Teruel,ES242
+provincia,45,Toledo,ES425
+provincia,46,Valencia/València,ES523
+provincia,47,Valladolid,ES418
+provincia,48,Bizkaia,ES213
+provincia,49,Zamora,ES419
+provincia,50,Zaragoza,ES243
+provincia,51,Ceuta,ES630
+provincia,52,Melilla,ES640

@@ -1,0 +1,12 @@
+CÓDIGO DE LA SERIE,DPBCOCCNFNOAPTOPN.T.ES,DPBPOCCNFNOAPTOPN.T.ES
+NÚMERO SECUENCIAL,1815303,1815943
+ALIAS DE LA SERIE,PB_1_1.1,PB_1_1.2
+DESCRIPCIÓN DE LA SERIE,Encuesta de Préstamos Banarios. Porcentaje neto. Cambios criterios aprobación préstamos o líneas de crédito a Sociedades no financieras. En general. Últimos 3 meses [discontinuada],Encuesta de Préstamos Banarios. Porcentaje neto. Cambios criterios aprobación préstamos o líneas de crédito a Sociedades no financieras. En general. Próximos 3 meses [discontinuada]
+DESCRIPCIÓN DE LAS UNIDADES,Porcentaje,Porcentaje
+FRECUENCIA,TRIMESTRAL,TRIMESTRAL
+MAR 2021,10.0,30.0
+JUN 2021,0.0,0.0
+SEP 2021,0.0,0.0
+DIC 2021,20.0,0.0
+FUENTE,Banco de España,Banco de España
+NOTAS,"El porcentaje neto es el porcentaje de entidades que han endurecido su oferta (o han visto incrementada su demanda), menos el porcentaje de entidades que han relajado su oferta(o han visto reducirse su demanda).","El porcentaje neto es el porcentaje de entidades que han endurecido su oferta (o han visto incrementada su demanda), menos el porcentaje de entidades que han relajado su oferta(o han visto reducirse su demanda)."

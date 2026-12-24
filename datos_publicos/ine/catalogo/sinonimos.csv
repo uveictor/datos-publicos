@@ -1,0 +1,66 @@
+operacion,palabras
+EPA,paro parados desempleo desempleados ocupados empleo trabajo trabajadores tasa actividad inactivos temporalidad autonomos
+EPF,gasto gastan gastar consumo familias hogares cesta compra comida alimentacion
+IPC,inflacion coste vida subida subido caro precios
+IPV,casas pisos inmobiliario vivienda compra
+IPVA,alquiler alquileres pisos casas
+ETDP,venta compraventa viviendas vendidas casas pisos herencias
+HPT,prestamos vivienda credito bancos
+EH,desahucios embargos impagos
+ECV,pobreza pobres desigualdad exclusion carencia ingresos riesgo
+ADRH,renta ingresos barrio barrios riqueza ricos municipio seccion censal gini
+EAES,sueldo sueldos salario salarios ganan cobra cobran nomina brecha salarial
+ETCL,sueldos salarios
+Encuesta sobre el tiempo de trabajo,jornada horas trabajadas
+Encuesta de empleo del tiempo,tareas domesticas ocio cuidados
+CNTR2010,pib crecimiento economico producto interior bruto economia
+CRE,pib regional comunidades autonomas producto interior bruto
+ECP,habitantes personas viven vive residentes extranjeros hogares
+DPOP,habitantes municipio pueblo pueblos ciudad ciudades
+Encuesta continua de hogares,viven sola solas solos unipersonales familias
+APEL,apellidos
+TNOM,nombres bebes frecuentes comunes
+MNPN,natalidad bebes nacidos hijos
+MNPD,mortalidad muertes muertos fallecidos
+MNPM,bodas casarse casados
+ENSD,divorciados
+EF,hijos maternidad embarazo
+TM,esperanza vida longevidad
+IDB,esperanza vida natalidad fecundidad hijos envejecimiento
+ECM,accidentes trafico cancer infarto covid enfermedades muere mueren muertes
+Estadística de suicidio en España,suicidios suicidarse
+EMCR,inmigracion emigracion inmigrantes emigrantes mudanzas
+PERE,emigrantes espanoles fuera
+ANES,nacionalizados
+EPS,medicos enfermeras farmaceuticos
+EMH,hospitales ingresos altas enfermos
+EDSE,enfermedades tabaco fumadores obesidad ejercicio
+EDAD,discapacitados dependientes
+EPD,discapacitados trabajan
+Encuesta sobre las personas sin hogar,techo indigentes calle
+EGHE,colegios colegio estudios escuela
+Estadística de enseñanza universitaria,estudiantes alumnos carreras
+Encuesta de inserción laboral de titulados universitarios,graduados carreras empleo
+VGD,maltrato machista
+CONA,delitos delincuencia condenas presos
+FR,turistas visitantes extranjeros llegadas
+EG,turistas visitantes
+ETR,viajes vacaciones
+EOH,hoteles viajeros pernoctaciones noches
+VTE,airbnb pisos
+SM,creadas nuevas creacion constituidas
+DIR,numero autonomos pymes negocios
+Estadística del procedimiento concursal,quiebras concursos acreedores insolvencia
+ICM,ventas tiendas comercios minorista
+IPI,fabricas fabricacion industria
+ICE,expectativas empresarios
+TICH,internet movil ordenador redes sociales conectados
+ETICCE,digitalizacion inteligencia artificial web
+PITEC,innovacion innovadoras
+I+D:E,investigacion cientificos investigadores
+RTR,basura reciclaje reciclar plasticos
+CMEA:A,contaminacion co2 gases invernadero
+SSA,consumo grifo
+EEA,ganaderia campo cultivos agricultores granjas
+ECE,electricidad luz gas
+TV,autobus metro tren avion pasajeros

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>datos_publicos</title>
+<meta name="description" content="Busca, filtra y descarga datos del INE, Eurostat y el Banco de España, y copia el código Python que lo hace.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 14V9h4v5zM6 14V5h4v9zM11 14V1h4v13z' fill='%230a7568'/></svg>">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>datos_publicos</h1>
+  <nav id="pestanas" aria-label="Qué quieres usar"></nav>
+  <p id="estado" role="status"></p>
+</header>
+<main>
+  <section id="panel" aria-label="Elegir"></section>
+  <div id="salida">
+    <section id="resultado" aria-label="Resultado" aria-live="polite"></section>
+    <section id="codigo" aria-label="Código">
+      <div class="barra-codigo">
+        <h2>Código</h2><span id="editado" hidden>Cambiado a mano <button type="button" class="enlace" id="deshacer">Deshacer</button></span>
+        <button type="button" id="copiar">Copiar</button>
+        <button type="button" id="ejecutar" class="principal">Ejecutar</button>
+      </div>
+      <textarea id="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Código Python"></textarea>
+      <p class="nota">Puedes cambiarlo y ejecutarlo aquí mismo. En tu ordenador funciona igual, con la librería instalada.</p>
+    </section>
+  </div>
+</main>
+<noscript>Esta página necesita JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

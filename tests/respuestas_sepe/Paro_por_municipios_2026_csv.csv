@@ -1,0 +1,10 @@
+;;;;PARO REGISTRADO POR MUNICIPIOS DESGLOSADO POR SEXO, TRAMOS DE EDAD Y SECTOR DE LA ACTIVIDAD ECONÓMICA;;;;;;;;;;;;;;;
+Código mes ;mes;Código de CA;Comunidad Autónoma;Codigo Provincia;Provincia;Codigo Municipio; Municipio;total Paro Registrado;Paro hombre edad < 25;Paro hombre edad 25 -45 ;Paro hombre edad >=45;Paro mujer edad < 25;Paro mujer edad 25 -45 ;Paro mujer edad >=45;Paro Agricultura;Paro Industria;Paro Construcción;Paro Servicios;Paro Sin empleo Anterior
+202601;Enero de 2026;1;Andalucía;4;Almería;04001;Abla;65;0;10;24;0;10;21;10;<5;5;45;<5
+202601;Enero de 2026;5;Canarias;35;Palmas, Las;35013;Moya;707;16;79;196;13;136;267;18;26;80;532;51
+202601;Enero de 2026;8;Castilla - La Mancha;16;Cuenca;16135;Moya;8;<5;<5;<5;0;0;<5;<5;<5;<5;<5;0
+202601;Enero de 2026;13;Madrid, Comunidad de;28;Madrid;28079;Madrid;134017;4282;21069;31320;3791;28629;44926;695;5323;8085;111088;8826
+202611;Noviembre de 2026;1;Andalucía;4;Almería;04001;Abla;61;0;7;23;<5;10;18;10;<5;<5;44;<5
+202611;Noviembre de 2026;5;Canarias;35;Palmas, Las;35013;Moya;719;16;78;188;24;144;269;20;31;72;521;75
+202611;Noviembre de 2026;8;Castilla - La Mancha;16;Cuenca;16135;Moya;9;0;<5;5;0;0;<5;<5;0;<5;5;0
+202611;Noviembre de 2026;13;Madrid, Comunidad de;28;Madrid;28079;Madrid;139182;4960;22131;31142;4629;31093;45227;674;4979;8094;114417;11018

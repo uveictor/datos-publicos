@@ -1,0 +1,239 @@
+codigo,id,nombre,tema,activa,ultimo_dato,tablas,microdatos,enlace
+OCE,495,Cifras de electores. Publicación mensual,,,,0,,
+OCE,490,Cifras del censo electoral,,,,1,,
+CNTR2000,20,Contabilidad Nacional Trimestral de España. Base 2000,,,,0,,
+CTNFSI,86,Cuentas Trimestrales no Financieras de los Sectores Institucionales. Base 2008,,,,0,,
+EAES:Q,407,Encuesta Cuatrienal de Estructural Salarial,,,,0,,
+EOT,39,Encuesta de Ocupación en Alojamientos Turísticos,,,,0,,
+ICV,236,Indicadores de Calidad de Vida,,,,508,,https://www.ine.es/dynt3/ICV/index.html
+ODS,343,Indicadores de la Agenda 2030 para el Desarrollo Sostenible,,,,0,,
+MNP_MFT,308,MNP Estadística de Muertes Fetales Tardías,,,,18,,
+MNP_PAR,306,MNP Estadística de Partos,,,,24,,
+MNP_RP,311,Movimiento Natural de la Población (Resultados Provisionales),,,,0,,
+MYH,333,Mujeres y Hombres en España,,,,138,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176984&idp=1254735576508
+ELEC,489,Procesos electorales,,,,0,,
+EPA,293,Encuesta de Población Activa (EPA),"Actividad, ocupación y paro",sí,Trimestre 3/2026,1093,Desde 1tr/1999,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176918
+,,Encuesta sobre el tiempo de trabajo,"Actividad, ocupación y paro",no periódica o finalizada,Año 2000,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176829
+EFPA,205,Flujos de la Población Activa,"Actividad, ocupación y paro",sí,Trimestre 3/2026,14,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176907
+,,Proyecciones de tasas de actividad,"Actividad, ocupación y paro",no periódica o finalizada,Serie 2016-2029,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176908
+,,Censo Agrario,Agricultura,sí,Año 2020,0,"1982, 1989, 1999, 2009 y 2020",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176851
+EEA,91,Encuesta sobre la Estructura de las Explotaciones Agrícolas,Agricultura,sí,Año 2023,0,Desde 1987,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176854
+,,Encuesta sobre métodos de producción en las explotaciones agrícolas 2009,Agricultura,no periódica o finalizada,Año 2009,0,2009,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176852
+SSA,285,Estadísticas sobre el Suministro y Saneamiento del Agua,Agua,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176834
+,,Estadísticas sobre el uso del agua,Agua,sí,Año 2018,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176839
+,,Indicadores sociales,Análisis sociales,no periódica o finalizada,Edición 2011,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176825
+,,Alteraciones de los municipios en los Censos de Población desde 1842,Cifras de población y Censos demográficos,sí,Año 2021,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176998
+CENSOP,463,Censo de Población,Cifras de población y Censos demográficos,sí,"01/01/2024,  01/01/2025 y 01/01/2026",988,Desde 2022,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176992
+CENSOPV,8,Censos de Población y Viviendas,Cifras de población y Censos demográficos,sí,01/01/2021,3,"1991, 2001, 2011 y 2021",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177108
+,,Cifras de población,Cifras de población y Censos demográficos,no periódica o finalizada,01/07/2022,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176951
+APEL,49,Distribución de Apellidos,Cifras de población y Censos demográficos,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009
+TNOM,16,Distribución de Nombres,Cifras de población y Censos demográficos,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177009
+,,Encuesta continua de hogares,Cifras de población y Censos demográficos,no periódica o finalizada,Año 2020,0,2014-2020,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176952
+,,Encuesta de Características Esenciales de la Población y las Viviendas,Cifras de población y Censos demográficos,sí,Año 2021,0,2021,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177092
+ECP,450,Estadística Continua de Población,Cifras de población y Censos demográficos,sí,2026-10-01,78,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177095
+NOM,189,Nomenclátor: Población del Padrón Continuo por Unidad Poblacional,Cifras de población y Censos demográficos,sí,01/01/2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177010
+PROP,326,Proyecciones de Población,Cifras de población y Censos demográficos,sí,2026-2076,135,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176953
+PROH,70,Proyección de Hogares,Cifras de población y Censos demográficos,sí,2026-2041,1,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176954
+,,Clasificación Nacional de Actividades Económicas. CNAE,Clasificaciones nacionales,sí,CNAE-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177032
+,,Clasificación Nacional de Educación. CNED,Clasificaciones nacionales,sí,CNED-2014,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177034
+,,Clasificación Nacional de Ocupaciones. CNO,Clasificaciones nacionales,sí,CNO-11,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177033
+,,Clasificación de Productos por Actividades. CPA,Clasificaciones nacionales,sí,CPA 2.2,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177035
+,,Encuesta de comercio al por mayor,Comercio,no periódica o finalizada,Año 1998,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176905
+,,Encuesta de comercio al por menor,Comercio,no periódica o finalizada,Año 1997,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176904
+EPSC,67,Estadística de Productos en el Sector Comercio,Comercio,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176903
+ICM,32,Índices de Comercio al por Menor,Comercio,sí,Octubre 2026,97,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176900
+ADRH,353,Atlas de distribución de renta de los hogares,Condiciones de vida,sí,Año 2024,540,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177088
+APSH,216,Encuesta de Centros y Servicios de Atención a las Personas Sin Hogar y en Exclusión Residencial,Condiciones de vida,sí,2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176925
+ECV,155,Encuesta de Condiciones de Vida (ECV),Condiciones de vida,sí,Año 2025,254,Desde 2004,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176807
+EPF,314,Encuesta de Presupuestos Familiares (EPF),Condiciones de vida,sí,Año 2025,126,Desde 2006,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176806
+,,Encuesta de empleo del tiempo,Condiciones de vida,no periódica o finalizada,2024/2025,0,"2002-2003, 2009-2010",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176815
+,,Encuesta sobre las personas sin hogar,Condiciones de vida,sí,Año 2022,0,"2005, 2012 y 2022",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176817
+UA,10,Indicadores Urbanos,Condiciones de vida,sí,Edición 2026,42,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176957
+,,Otras encuestas de presupuestos familiares,Condiciones de vida,no periódica o finalizada,Año 2005,0,1tr/1985 - 4tr/ 1997,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176819
+,,Panel de hogares de la UE,Condiciones de vida,no periódica o finalizada,Año 2001,0,1994-2001,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176818
+IPV,15,Índice de Precios de la Vivienda (IPV),Construcción y vivienda,sí,Trimestre 3/2026,6,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736152838
+IPCO,486,Índice de Producción de la Construcción,Construcción y vivienda,sí,Octubre 2026,9,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177119
+IMM,104,Índices de Precios de Materiales y Energía e Índices Nacionales de la Mano de Obra,Construcción y vivienda,sí,Junio 2026,8,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736154972
+BSA,342,Cuentas Medioambientales: Cuenta de Bienes y Servicios Ambientales,Cuentas ambientales,sí,serie 2014-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177053
+CMEA:A,288,Cuentas Medioambientales: Cuenta de Emisiones a la Atmósfera,Cuentas ambientales,sí,serie 2008-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176941
+CFM,290,Cuentas Medioambientales: Cuenta de Flujos de Materiales,Cuentas ambientales,sí,serie 2008-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176943
+CIAMB,289,Cuentas Medioambientales: Cuenta de Impuestos Ambientales,Cuentas ambientales,sí,serie 2008-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176942
+CSMOT,485,Cuentas Medioambientales: Cuenta de Subvenciones Medioambientales y Otras Transferencias Similares,Cuentas ambientales,sí,serie 2020-2025,4,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177118
+CFFE,339,Cuentas medioambientales: Cuenta de flujos físicos de la energía,Cuentas ambientales,sí,serie 2015-2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177046
+CGPM,338,Cuentas medioambientales: Cuenta de gasto en protección medioambiental,Cuentas ambientales,sí,serie 2014-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177048
+,,Otras cuentas medioambientales,Cuentas ambientales,sí,Año 2016,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176944
+IMA,468,Panel de Indicadores Medioambientales,Cuentas ambientales,sí,Edición 2025,51,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177113
+CNTR2010,237,Contabilidad Nacional Trimestral de España: Principales Agregados,Cuentas económicas,sí,Trimestre 3/2026,11,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736164439
+CRE,257,Contabilidad Regional de España,Cuentas económicas,sí,Serie 2000-2025,38,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736167628
+CNEAG,345,Contabilidad nacional anual de España: agregados por rama de actividad,Cuentas económicas,sí,Serie 1995-2025,14,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177056
+CNE,344,Contabilidad nacional anual de España: principales agregados,Cuentas económicas,sí,Serie 1995-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177057
+CNE:TIO,349,Contabilidad nacional anual de España: tablas Input-Output,Cuentas económicas,sí,Año 2023,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177058
+CNE:TOD,348,Contabilidad nacional anual de España: tablas de Origen y Destino,Cuentas económicas,sí,Datos provisionales 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177059
+CSTE,248,Cuenta Satélite del Turismo de España,Cuentas económicas,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736169169
+CSES,472,Cuenta satélite de la economía social,Cuentas económicas,sí,Años 2019-2023,8,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177120
+CTNFSI,246,Cuentas Trimestrales no Financieras de los Sectores Institucionales,Cuentas económicas,sí,Trimestre 2/2026,17,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736165305
+CNFSI,346,Cuentas anuales no financieras de los sectores institucionales,Cuentas económicas,sí,Serie 1995-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177054
+,,Tabla de pensiones,Cuentas económicas,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177063
+IRIVA,79,"Índices de Reparto Regional del IVA y los Impuestos Especiales sobre la Cerveza, sobre el Alcohol y Bebidas Derivadas y sobre Productos Intermedios",Cuentas económicas,sí,Serie 2000-2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736167628
+EPD,142,Discapacidad en el mercado laboral: empleo,Discapacidad y mercado laboral,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736055502
+SPD,252,Discapacidad en el mercado laboral: salarios,Discapacidad y mercado laboral,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176911
+VLPD,409,Discapacidad en el mercado laboral: vida laboral,Discapacidad y mercado laboral,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177069
+,,Avance de la estadística de la enseñanza universitaria,Educación y cultura,no periódica o finalizada,Curso 2005/2006,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176752
+EGHE,161,Encuesta de Gasto de los Hogares en Educación,Educación y cultura,sí,Curso 2023-2024,0,2019-2020 y 2023-2024,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176983
+,,Encuesta de financiación y gastos de la enseñanza privada,Educación y cultura,sí,Curso 2020/2021,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176760
+,,Encuesta sobre la participación de la población adulta en las actividades de aprendizaje,Educación y cultura,sí,Año 2022,0,"2007, 2011 ,2016 y 2022",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176759
+,,Encuesta sobre movilidad internacional de los estudiantes,Educación y cultura,no periódica o finalizada,Año 2014,0,2014,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176982
+,,Estadística de bibliotecas,Educación y cultura,no periódica o finalizada,Año 2018,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176768
+,,Estadística de enseñanza universitaria,Educación y cultura,no periódica o finalizada,Curso 2010/2011,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176744
+,,Estadística de producción editorial de libros,Educación y cultura,no periódica o finalizada,Año 2019,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176767
+,,Pruebas de acceso a la universidad,Educación y cultura,no periódica o finalizada,Año 2012,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176751
+DAE,166,Demografía Armonizada de Empresas,Empresas,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736161927
+ECSE,249,Encuesta Coyuntural sobre Stocks y Existencias,Empresas,sí,Trimestre 3/2026,5,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176995
+,,Encuesta sobre acceso a financiación de las empresas,Empresas,no periódica o finalizada,Año 2010,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736162453
+EEE:COM,256,Estadística Estructural de Empresas: Sector Comercio,Empresas,sí,Año 2024,28,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176902
+EEE:IND,24,Estadística Estructural de Empresas: Sector Industrial,Empresas,sí,Año 2024,35,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736143952
+EEE:SER,130,Estadística Estructural de Empresas: Sector Servicios,Empresas,sí,Año 2024,28,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176865
+EEPG,177,Estadística de Empresas según su pertenencia a grupos,Empresas,sí,Año 2024,12,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736161127
+FILEXT,116,Estadística de Filiales de Empresas Españolas en el Exterior,Empresas,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736162975
+SM,125,Estadística de Sociedades Mercantiles,Empresas,sí,Octubre 2026,49,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177026
+,,Estadística del procedimiento concursal,Empresas,no periódica o finalizada,4º trimestre y año 2020 definitivo,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177018
+EEECN,473,Estadística estructural de empresas: Sector Construcción,Empresas,sí,Año 2024,16,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177121
+ECVG,474,Estadística sobre Cadenas de Valor Globales,Empresas,sí,Trienio 2023,24,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177116
+DIR,43,Explotación Estadística del Directorio Central de Empresas,Empresas,sí,01/01/2026,25,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736160707
+ICE,163,Indicadores de Confianza Empresarial,Empresas,sí,Trimestre 4/2026,12,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736163552
+ICNE,258,Índice de Cifra de Negocios Empresarial,Empresas,sí,Octubre 2026,4,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176958
+STEC,465,Comercio Internacional de Servicios por Características de las Empresas (STEC),Encuestas globales del sector servicios,sí,Año 2023,8,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177112
+MOS,464,Comercio Internacional de Servicios por Modos de Suministro (MoS),Encuestas globales del sector servicios,sí,Año 2024,4,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177111
+,,Encuesta de servicios audiovisuales,Encuestas globales del sector servicios,no periódica o finalizada,Año 1997,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176974
+,,Encuesta de servicios industriales de limpieza,Encuestas globales del sector servicios,no periódica o finalizada,Año 1995,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176978
+,,Encuesta de servicios informáticos,Encuestas globales del sector servicios,no periódica o finalizada,Año 1995,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176977
+,,Encuesta de servicios personales,Encuestas globales del sector servicios,no periódica o finalizada,Año 1997,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176976
+,,Encuesta de servicios postales y de telecomunicaciones,Encuestas globales del sector servicios,no periódica o finalizada,Año 1996,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176973
+,,Encuesta de servicios técnicos,Encuestas globales del sector servicios,no periódica o finalizada,Año 1997,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176975
+ICES,44,Encuesta sobre Comercio Internacional de Servicios y otras Operaciones Internacionales,Encuestas globales del sector servicios,no periódica o finalizada,Trimestre 4/2022,4,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736174702
+EPSS,178,Estadística de Productos en el Sector Servicios,Encuestas globales del sector servicios,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176898
+,,Estadísticas de filiales de empresas extranjeras en el sector servicios,Encuestas globales del sector servicios,no periódica o finalizada,Año 2007,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176899
+IAS,31,Indicadores de Actividad del Sector Servicios,Encuestas globales del sector servicios,sí,Octubre 2026,12,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176863
+IPSS,250,Índice de Producción del Sector Servicios,Encuestas globales del sector servicios,sí,Octubre 2026,7,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177099
+IPS,14,Índices de Precios del Sector Servicios,Encuestas globales del sector servicios,sí,Trimestre 3/2026,9,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176864
+HPT,40,Estadística de Hipotecas,Estadísticas financieras y monetarias,sí,Octubre 2026,57,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736170236
+ETDP,7,Estadística de Transmisión de Derechos de la Propiedad,Estadísticas financieras y monetarias,sí,Octubre 2026,17,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736171438
+,,Estadística de efectos de comercio impagados,Estadísticas financieras y monetarias,no periódica o finalizada,Diciembre 2015,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736169832
+EH,259,Estadística sobre Ejecuciones Hipotecarias,Estadísticas financieras y monetarias,sí,Trimestre 3/2026,15,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176993
+,,Suspensiones de pagos y declaraciones de quiebra,Estadísticas financieras y monetarias,no periódica o finalizada,Año 2004,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736171545
+,,Ventas a plazos,Estadísticas financieras y monetarias,no periódica o finalizada,Julio 1999,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736171834
+CDMGE,425,Comercio diario al por menor de grandes empresas,Experimentales,,,1,,https://www.ine.es/experimental/cdmge/
+CODEM,426,Coyuntura demográfica de empresas,Experimentales,,,14,,https://www.ine.es/experimental/codem/experimental_codem.htm
+CMEA:T,476,Cuentas de Emisiones a la Atmósfera Trimestrales,Experimentales,,,2,,https://www.ine.es/experimental/ceatr/experimental_ceatr.htm
+GDVE,412,Distribución del gasto en destino realizado por los visitantes extranjeros en sus visitas a España,Experimentales,,,14,,https://www.ine.es/experimental/gasto_tarjetas/trimestral.htm
+GDRE,452,Distribución del gasto realizado por los residentes en sus visitas al Extranjero según país de destino,Experimentales,,,6,,https://www.ine.es/experimental/turismo_gasto/turistas_residentes_gasto_extranjero.htm
+,,Estimador Adelantado de la Encuesta de Turismo de Residentes,Experimentales,,,0,,https://www.ine.es/experimental/etr/experimental_etr.htm
+,,Estudios de movilidad a partir de la telefonía móvil,Experimentales,,,0,,https://www.ine.es/experimental/movilidad/experimental_em.htm
+IMCV,433,Indicador Multidimensional de Calidad de Vida,Experimentales,,,0,,https://www.ine.es/experimental/imcv/experimental_ind_multi_calidad_vida.htm
+TMOV_E,437,Medición del turismo emisor a partir de la posición de los teléfonos móviles,Experimentales,,,5,,https://www.ine.es/experimental/turismo_moviles/experimental_turismo_moviles.htm#!turismo_emisor
+TMOV_I,438,Medición del turismo interno interprovincial a partir de la posición de los teléfonos móviles,Experimentales,,,11,,https://www.ine.es/experimental/turismo_moviles/experimental_turismo_moviles_interno.htm
+TMOV_R,436,Medición del turismo receptor a partir de la posición de los teléfonos móviles,Experimentales,,,5,,https://www.ine.es/experimental/turismo_moviles/experimental_turismo_moviles.htm#!turismo_receptor
+OAT,429,Ocupación en alojamientos turísticos,Experimentales,,,16,,https://www.ine.es/experimental/ocupacion/experimental_ocupacion.htm
+VIME,484,Visualizador de multilocalización empresarial (VIME),Experimentales,,,0,,https://www.ine.es/experimental/VIME/experimental_visualizador_empresarial.htm
+VTE,410,Viviendas turísticas en España,Experimentales,,,5,,https://www.ine.es/experimental/viv_turistica/experimental_viv_turistica.htm
+IPVA,432,Índice de Precios de Vivienda en Alquiler,Experimentales,,,20,,
+EF,340,Encuesta de Fecundidad,Fenómenos demográficos,sí,Datos definitivos. Año 2025,3,"1985, 1999 y 2018",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177006
+,,Encuesta nacional de inmigrantes,Fenómenos demográficos,no periódica o finalizada,Año 2007,0,2007,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177005
+ANES,336,Estadística de Adquisiciones de Nacionalidad Española de Residentes,Fenómenos demográficos,sí,Año 2025,28,Desde 2013,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177001
+EM,71,Estadística de Migraciones,Fenómenos demográficos,no periódica o finalizada,Provisionales semestre 1/2022 y definitivos 2021,171,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177000
+EMCR,455,Estadística de Migraciones y Cambios de Residencia,Fenómenos demográficos,sí,2025,145,Desde 2021,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177098
+EDES,406,Estimacion del numero de defunciones semanales (EDeS),Fenómenos demográficos,sí,Semana 49 2026,13,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177074
+EMN,424,Estimación Mensual de Nacimientos,Fenómenos demográficos,sí,Octubre 2026,7,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177079
+IDB,33,Indicadores Demográficos Básicos,Fenómenos demográficos,sí,Año 2026 y 2025,346,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177003
+MNPD,309,MNP Estadística de Defunciones,Fenómenos demográficos,sí,Año 2025,62,Desde 1975,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177008
+MNPM,305,MNP Estadística de Matrimonios,Fenómenos demográficos,sí,Año 2025,114,Desde 1976,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176999
+MNPN,307,MNP Estadística de Nacimientos,Fenómenos demográficos,sí,Año 2025,74,Desde 1975,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177007
+,,Movimiento natural de la población de españoles en el extranjero,Fenómenos demográficos,no periódica o finalizada,Año 2003,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177029
+TM,197,Tablas de Mortalidad,Fenómenos demográficos,sí,Año 2025,9,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177004
+EG,329,Encuesta de Gasto Turístico,Hostelería y turismo,sí,Octubre 2026,29,Desde 10/2015,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177002
+EOH,238,Encuesta de Ocupación Hotelera,Hostelería y turismo,sí,Noviembre 2026,41,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177015
+EOA,328,Encuesta de Ocupación en Albergues,Hostelería y turismo,sí,Octubre 2026,32,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176964
+EOTR,241,Encuesta de Ocupación en Alojamientos de Turismo Rural,Hostelería y turismo,sí,Octubre 2026,36,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176963
+EOAP,239,Encuesta de Ocupación en Apartamentos Turísticos,Hostelería y turismo,sí,Octubre 2026,40,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176962
+EOAC,240,Encuesta de Ocupación en Campings,Hostelería y turismo,sí,Octubre 2026,42,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176961
+ETR,334,Encuesta de turismo de residentes,Hostelería y turismo,sí,Trimestre 3/2026,103,Desde 2/2015,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176990
+,,Encuesta sobre la estructura de empresas de agencias de viajes,Hostelería y turismo,no periódica o finalizada,Año 1997,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176970
+,,Encuesta sobre la estructura de las empresas hoteleras,Hostelería y turismo,no periódica o finalizada,Año 1996,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176969
+IRSH,180,Indicadores de Rentabilidad del Sector Hotelero,Hostelería y turismo,sí,Noviembre 2026,8,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177015
+,,Movimiento de viajeros en acampamentos turísticos,Hostelería y turismo,no periódica o finalizada,Año 1998,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177017
+,,Movimiento de viajeros en establecimientos hoteleros,Hostelería y turismo,no periódica o finalizada,Año 1998,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177016
+FR,330,Movimientos Turísticos en Fronteras,Hostelería y turismo,sí,Octubre 2026,22,Desde 10/2015,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176996
+IPH,132,Índice de Precios Hoteleros,Hostelería y turismo,sí,Noviembre 2026,3,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177015
+IPTR,63,Índice de Precios de Alojamientos de Turismo Rural,Hostelería y turismo,sí,Octubre 2026,4,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176963
+IPAP,61,Índice de Precios de Apartamentos Turísticos,Hostelería y turismo,sí,Octubre 2026,3,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176962
+IPAC,62,Índice de Precios de Camping,Hostelería y turismo,sí,Octubre 2026,2,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176961
+IIH,254,Índice de ingresos hoteleros,Hostelería y turismo,no periódica o finalizada,Diciembre 2009,4,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176966
+EIAP,93,Encuesta Industrial Anual de Productos,Industria y energía,sí,Año 2025,8,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736149053
+ECE,110,Encuesta de Consumos Energéticos,Industria y energía,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736146240
+ICN,42,Índices de Cifras de Negocios en la Industria,Industria y energía,sí,Octubre 2026,18,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736148782
+IPRI,27,Índices de Precios Industriales,Industria y energía,sí,Noviembre 2026,35,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736147699
+IPRX-M,48,Índices de Precios de Exportación y de Importación de Productos Industriales,Industria y energía,sí,Octubre 2026,54,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736148943
+IPI,26,Índices de Producción Industrial,Industria y energía,sí,Octubre 2026,21,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736145519
+,,Índices de entradas de pedidos en la industria,Industria y energía,no periódica o finalizada,Diciembre 2019 y año 2019,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736148149
+PITEC,103,Encuesta sobre Innovación en las Empresas,Investigación y desarrollo,sí,Año 2024,0,2003-2016,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176755
+,,Encuesta sobre recursos humanos en ciencia y tecnología,Investigación y desarrollo,no periódica o finalizada,Año 2009,0,2009,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176980
+I+D:AP,100,Estadística sobre Actividades en I+D en el Sector Administración Pública,Investigación y desarrollo,sí,Año 2025,1,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176754
+I+D:E,99,Estadística sobre Actividades en I+D en el Sector Empresas,Investigación y desarrollo,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176754
+I+D:ES,102,Estadística sobre Actividades en I+D en el Sector Enseñanza Superior,Investigación y desarrollo,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176754
+I+D:ISFL,101,Estadística sobre Actividades en I+D en el Sector Instituciones Privadas sin Fines de Lucro,Investigación y desarrollo,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176754
+BIOT,174,Estadística sobre el Uso de Biotecnología,Investigación y desarrollo,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176808
+IAT,141,Indicadores de Alta Tecnología,Investigación y desarrollo,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176979
+TICH,153,Encuesta sobre Equipamiento y Uso de Tecnologías de Información y Comunicación en los Hogares,Nuevas tecnologías de la información y la comunicación,sí,Año 2026,5,Desde 2003,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176741
+ETICCE,129,Encuesta sobre el Uso de Tecnologías de la Información y las Comunicaciones y del Comercio Electrónico en las Empresas,Nuevas tecnologías de la información y la comunicación,sí,Año 2025-Trimestre 1/2026,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176743
+ITIC,115,Indicadores del Sector de Tecnologías de la Información y las Comunicaciones (TIC),Nuevas tecnologías de la información y la comunicación,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176742
+,,Encuesta de inserción laboral de titulados universitarios,Otras operaciones de mercado laboral,sí,Año 2019,0,"2014, 2019",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176991
+,,Encuesta de transición educativa-formativa e inserción laboral,Otras operaciones de mercado laboral,sí,Año 2019,0,"2005, 2019",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736056996
+EMLG,234,Estadística de Movilidad Laboral y Geográfica,Otras operaciones de mercado laboral,no periódica o finalizada,Año 2023,48,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176909
+,,Encuesta de hogares y medio ambiente 2008,Otras operaciones medioambientales,no periódica o finalizada,Año 2008,0,2008,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176950
+DPOP,22,Cifras Oficiales de Población de los Municipios Españoles: Revisión del Padrón Municipal,Padrón,sí,01/01/2026,65,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177011
+,,Estadística de variaciones residenciales,Padrón,no periódica o finalizada,Año 2021,0,1988 - 2021,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177013
+,,Estadística del Padrón continuo,Padrón,no periódica o finalizada,Datos definitivos 01/01/2022,0,Desde 2003,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177012
+PERE,230,Estadística del Padrón de la Población Española Residente en el Extranjero,Padrón,sí,01/01/2026,15,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177014
+,,Relación de municipios y sus códigos por provincias,Padrón,sí,01/01/2026,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177031
+,,Actuaciones de la Oficina del Censo Electoral,Procesos electorales,sí,Mayo 2026,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176828
+CRS,371,Cuentas Medioambientales: Cuenta de los Residuos,Residuos y Protección ambiental,sí,serie 2015-2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177062
+EGR,286,Estadísticas sobre Generación de Residuos,Residuos y Protección ambiental,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176841
+RTR,287,Estadísticas sobre Recogida y Tratamiento de Residuos,Residuos y Protección ambiental,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176844
+EAPM,107,Estadísticas sobre las Actividades de Protección Medioambiental,Residuos y Protección ambiental,sí,Año 2024,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176846
+EACL,139,Encuesta Anual de Coste Laboral,Salarios y costes laborales,sí,Año 2025,25,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736060920
+EAES,140,Encuesta Anual de Estructura Salarial,Salarios y costes laborales,sí,Año 2024,26,"1995, 2002, 2006, 2010, 2014, 2018 y 2022",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177025
+EAES:Q,121,Encuesta Cuatrienal de Estructura Salarial,Salarios y costes laborales,sí,Año 2024,152,"1995, 2002, 2006, 2010, 2014, 2018 y 2022",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177025
+ETCL,303,Encuesta Trimestral de Coste Laboral (ETCL),Salarios y costes laborales,sí,Trimestre 3/2026,59,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736045053
+,,Encuesta de salarios en la industria y los servicios,Salarios y costes laborales,no periódica o finalizada,Trimestre 4/2000,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176831
+ICLA,6,Índice de Coste Laboral Armonizado,Salarios y costes laborales,sí,Trimestre 3/2026,12,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736053992
+IPT,137,Índice de Precios del Trabajo,Salarios y costes laborales,sí,Año 2024,18,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177027
+EES,229,Encuesta Europea de Salud,Salud,no periódica o finalizada,Año 2020,0,"2009, 2014 y 2020",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176784
+ENSE,233,Encuesta Nacional de Salud (ENSE),Salud,no periódica o finalizada,Año 2017,0,2011 y 2017,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176783
+EDAD,150,"Encuesta de Discapacidad, Autonomía Personal y Situaciones de Dependencia",Salud,sí,Año 2023,0,"1986, 1999, 2008, 2020 y 2023",https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176782
+EMH,147,Encuesta de Morbilidad Hospitalaria,Salud,sí,Año 2024,0,Desde 1978,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176778
+EDSE,470,Encuesta de Salud de España,Salud,sí,Año 2025,0,2023,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177114
+,,Encuesta de integración social y salud,Salud,no periódica o finalizada,Año 2012,0,2012,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176987
+,,Encuesta de salud y hábitos sexuales,Salud,no periódica o finalizada,Año 2003,0,2003,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176785
+,,Establecimientos sanitarios con régimen de internado,Salud,no periódica o finalizada,Año 1995,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176786
+ECM,23,Estadística de Defunciones según la Causa de Muerte,Salud,sí,Definitivos 2025,12,Desde 1975,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176780
+EPS,148,Estadística de Profesionales Sanitarios Colegiados,Salud,sí,Año 2025,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176781
+,,Estadística de indicadores hospitalarios,Salud,no periódica o finalizada,Año 2005,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176779
+,,Estadística de Juzgados de Paz,Seguridad y justicia,no periódica o finalizada,Año 2018,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176794
+ENSD,66,"Estadística de Nulidades, Separaciones y Divorcios",Seguridad y justicia,sí,Año 2025,127,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176798
+VGD,215,Estadística de Violencia Doméstica y Violencia de Género,Seguridad y justicia,sí,Año 2025,95,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176866
+CONA,213,Estadística de la Población Condenada Adulta,Seguridad y justicia,sí,Año 2025,69,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176793
+CONM,214,Estadística de la Población Condenada Menor de Edad,Seguridad y justicia,sí,Año 2025,62,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176795
+,,Estadística de lo contencioso administrativo,Seguridad y justicia,no periódica o finalizada,Año 2006,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176799
+,,Estadística de suicidio en España,Seguridad y justicia,no periódica o finalizada,Año 2006,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176797
+,,Estadística sobre litigios en arrendamientos urbanos,Seguridad y justicia,no periódica o finalizada,Año 2020,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176796
+,,Boletín mensual de estadística,Síntesis estadística,no periódica o finalizada,Diciembre 2016,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177024
+TIVA,482,Panel de Indicadores de Comercio Internacional de Valor Añadido,Síntesis estadística,sí,Edición 2024,26,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177122
+,,Encuesta de turismos de servicio público,Transporte,no periódica o finalizada,Año 1996,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176972
+,,Encuestas sobre actividad de las empresas de transporte de viajeros,Transporte,no periódica o finalizada,Año 1997,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176971
+TV,297,Estadística de Transporte de Personas,Transporte,sí,Octubre 2026,8,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176906
+,,Estadística del taxi,Transporte,no periódica o finalizada,Año 2019,0,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176959
+TF,171,Estadística sobre Transporte Ferroviario,Transporte,sí,Trimestre 3/2026,19,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177040
+IGC,331,Índice de Garantía de la Competitividad,Índices de precios de consumo y vivienda,sí,Octubre 2026,1,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177109
+IPC,25,Índice de Precios de Consumo (IPC),Índices de precios de consumo y vivienda,sí,Noviembre 2026,59,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176802
+IPCA,18,Índice de Precios de Consumo Armonizado (IPCA),Índices de precios de consumo y vivienda,sí,Noviembre 2026,42,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176803
+IRAV,481,Índice de Referencia de Arrendamientos de Vivienda,Índices de precios de consumo y vivienda,sí,Noviembre 2026,1,,https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177110

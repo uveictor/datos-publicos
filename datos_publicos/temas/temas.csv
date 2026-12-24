@@ -1,0 +1,120 @@
+tema,que_mide,fuente,abre,id,territorio,frecuencia
+hipotecas,"Hipotecas firmadas: número e importe, por tipo de finca",INE,tabla,76317,"España, provincias",mensual
+hipotecas,"Hipotecas firmadas: número e importe, por tipo de finca",INE,tabla,76316,"España, comunidades",mensual
+hipotecas,"Hipotecas firmadas según la entidad que las concede",INE,tabla,3202,"España, provincias",mensual
+hipotecas,"Tipo de interés medio al firmar, fijo y variable",INE,tabla,76315,España,mensual
+hipotecas,"Porcentaje de hipotecas a tipo fijo y a tipo variable",INE,tabla,76319,España,mensual
+hipotecas,"Plazo medio, en años",INE,tabla,24458,España,mensual
+hipotecas,"Viviendas con ejecución hipotecaria iniciada, nuevas y usadas",INE,tabla,76199,"España, comunidades",trimestral
+hipotecas,"Viviendas con ejecución hipotecaria iniciada, nuevas y usadas",INE,tabla,10744,"España, provincias",anual
+hipotecas,"Viviendas habituales de particulares con ejecución hipotecaria",INE,tabla,24468,España,trimestral
+hipotecas,"Euríbor a un año",Banco de España,serie,D_1NBAF472,Zona euro,mensual
+hipotecas,"IRPH: tipo medio de las hipotecas a más de tres años",Banco de España,serie,D_1T9H0000,España,mensual
+hipotecas,"Tipo medio (TAE) de los préstamos nuevos para vivienda",Banco de España,serie,DPU1TI2THIVA,España,mensual
+hipotecas,"Dinero que deben los hogares por comprar vivienda",Banco de España,serie,D_MEE62100,España,trimestral
+hipotecas,"Crédito para vivienda, en porcentaje del PIB",Banco de España,serie,D_IMVCHOGVP,España,trimestral
+hipotecas,"Porcentaje de crédito para vivienda que no se paga (dudoso)",Banco de España,serie,D_IMVCDHOGR,España,trimestral
+hipotecas,"Porcentaje de préstamos por más del 80 % del precio",Banco de España,serie,DHIRINOAPLCPRUVT_TPRPVS81.T,España,trimestral
+hipotecas,"Parte de la renta que se va en pagar la hipoteca el primer año",Banco de España,serie,D_TKB57210_IPV,España,trimestral
+hipotecas,"Personas con retrasos en el pago de la hipoteca o el alquiler",Eurostat,tabla,ilc_mdes06,Países,anual
+vivienda,"Índice de precios de vivienda, nueva y de segunda mano (IPV)",INE,tabla,80270,"España, comunidades",trimestral
+vivienda,"Valor de tasación del metro cuadrado, según las cuentas de las tasadoras",Banco de España,serie,D_USTVAME0012,España,trimestral
+vivienda,"Años de renta que cuesta una vivienda",Banco de España,serie,D_TKB57110_IPV,España,trimestral
+vivienda,"Índice de precios de vivienda",Eurostat,tabla,prc_hpi_q,Países,trimestral
+vivienda,"Compraventas de vivienda, nueva y usada, libre y protegida",INE,tabla,6150,"España, comunidades, provincias",mensual
+vivienda,"Viviendas transmitidas: compraventa, herencia, donación...",INE,tabla,6149,"España, comunidades, provincias",mensual
+vivienda,"Viviendas empezadas a construir",Banco de España,serie,D_1KB02000,España,mensual
+vivienda,"Viviendas que hay en total",Banco de España,serie,DHIVANOAPLEPVUVT.M,España,mensual
+vivienda,"Viviendas ocupadas y vacías",Eurostat,tabla,cens_21dwob_r3,"Países, comunidades, provincias",solo 2021
+vivienda,"Índice de precios del alquiler (IPVA)",INE,tabla,59060,"España, municipios de más de 10.000 habitantes",anual
+vivienda,"Índice de precios del alquiler (IPVA)",INE,tabla,59061,"España, distritos de las capitales de provincia",anual
+vivienda,"Subida máxima de los alquileres que se actualizan (IRAV)",INE,tabla,72975,España,mensual
+vivienda,"Viviendas turísticas y sus plazas",INE,tabla,39363,"España, municipios",dos veces al año
+vivienda,"Porcentaje de viviendas que son turísticas",INE,tabla,39366,"España, municipios",dos veces al año
+vivienda,"Hogares en propiedad, en alquiler o en cesión",INE,tabla,76845,"España, comunidades",anual
+vivienda,"Población que gasta en su casa más del 40 % de su renta",Eurostat,tabla,ilc_lvho07a,Países,anual
+vivienda,"Población que gasta en su casa más del 40 % de su renta",Eurostat,tabla,ilc_lvho07_r,"Países, comunidades",anual
+vivienda,"Población que vive hacinada",Eurostat,tabla,ilc_lvho05a,Países,anual
+vivienda,"Habitantes en zona inundable por ríos cada 100 años",MITECO,poblacion,100,Municipios,sin serie
+vivienda,"Valor tasado del metro cuadrado, el que se suele citar",Ministerio de Vivienda,tabla,VDP006,"España, comunidades, provincias",trimestral
+vivienda,"Alquiler mensual y superficie de las viviendas alquiladas",Ministerio de Vivienda,tabla,VDP001,Municipios,anual
+vivienda,"Precio medio de las compraventas, y cuántas hay en cada provincia",Ministerio de Vivienda,tabla,VDP003,"España, provincias",trimestral
+vivienda,"Precio del metro cuadrado de suelo urbano",Ministerio de Vivienda,tabla,VDP004,"España, comunidades, provincias",trimestral
+vivienda,"Viviendas principales, y las que son secundarias o están vacías",Ministerio de Vivienda,tabla,VDP002,Provincias,anual
+vivienda,"Viviendas empezadas y terminadas, libres y protegidas",Ministerio de Vivienda,tabla,VDP005,Provincias,mensual
+vivienda,"Vivienda protegida (VPO) y ayudas para rehabilitar",Ministerio de Vivienda,tabla,VDP007,Provincias,mensual
+hogar,"Hogares según cuánta gente vive en ellos",INE,tabla,60133,"España, provincias",trimestral
+hogar,"Hogares según cuánta gente vive en ellos",INE,tabla,60131,"España, comunidades",trimestral
+hogar,"Personas por hogar, de media",INE,tabla,60134,"España, provincias",trimestral
+hogar,"Hogares que habrá en los próximos 15 años",INE,tabla,54562,"Comunidades, provincias",anual
+hogar,"Hogares por tipo: parejas, personas solas, con hijos...",Eurostat,tabla,lfst_hhnhtych,Países,anual
+hogar,"Edad a la que los jóvenes se van de casa",Eurostat,tabla,yth_demo_030,Países,anual
+hogar,"Renta neta media de los hogares, del año anterior",INE,tabla,49146,"España, comunidades",anual
+hogar,"Renta neta media según el tipo de hogar, del año anterior",INE,tabla,9948,España,anual
+hogar,"Renta de los hogares calle a calle: una tabla por provincia",INE,tablas,ADRH,"Municipios, distritos, secciones censales",anual
+hogar,"Hogares que llegan mal a fin de mes",INE,tabla,9993,"España, comunidades",anual
+hogar,"Gasto medio de los hogares, según cuánta gente vive en ellos",INE,tabla,73999,"España, comunidades",anual
+hogar,"Gasto de cada hogar encuestado (microdatos de la EPF)",INE,encuestas,EPF,"España, comunidades",anual
+hogar,"Ingresos y condiciones de vida de cada hogar (microdatos, ECV)",INE,encuestas,ECV,"España, comunidades",anual
+hogar,"Porcentaje de la renta que ahorran los hogares",Banco de España,serie,DSPC102020CB8B000_SS14A_TPRB6B000.T,España,trimestral
+hogar,"Deuda de los hogares, en porcentaje de su renta",Eurostat,tabla,tec00104,Países,anual
+empleo,"Tasas de paro, empleo y actividad, por sexo",INE,tabla,65349,"España, provincias",trimestral
+empleo,"Tasa de paro por sexo y edad",INE,tabla,65334,"España, comunidades",trimestral
+empleo,"Tasa de paro de larga duración, por sexo y edad",INE,tabla,67577,España,trimestral
+empleo,"Ocupados: agricultura, industria, construcción y servicios",INE,tabla,65354,"España, provincias",trimestral
+empleo,"Asalariados con contrato indefinido y temporal, por sexo",INE,tabla,65328,"España, comunidades",trimestral
+empleo,"Ocupados según sus estudios, por sexo",INE,tabla,65307,"España, comunidades",trimestral
+empleo,"Lo que contestó cada persona (microdatos de la EPA)",INE,encuestas,EPA,"España, comunidades, provincias",trimestral
+empleo,"Paro registrado en las oficinas del SEPE",Banco de España,serie,D_1JA0D000,España,mensual
+empleo,"Paro registrado, por sexo, edad y sector",SEPE,tabla,paro,Municipios,mensual
+empleo,"Contratos firmados, indefinidos y temporales, por sexo y sector",SEPE,tabla,contratos,Municipios,mensual
+empleo,"Afiliados a la Seguridad Social a fin de mes. El Banco dice «miles», pero son personas",Banco de España,serie,DEPSEGS1AF_XRTODS.M,España,mensual
+empleo,"Afiliados por provincia, sexo y régimen (asalariados, autónomos, hogar...)",Seguridad Social,tabla,03m,"España, provincias",mensual
+empleo,"Afiliados por provincia, sexo y edad",Seguridad Social,tabla,11m,"España, provincias",mensual
+empleo,"Afiliados por sector, desestacionalizados: asalariados y no asalariados",Seguridad Social,tabla,10mb25,España,mensual
+empleo,"Afiliados extranjeros, por provincia, sexo y régimen",Seguridad Social,tabla,3m,"España, provincias",mensual
+empleo,"Tasa de paro por sexo y edad",Eurostat,tabla,une_rt_m,Países,mensual
+empleo,"Tasa de paro de los jóvenes",Eurostat,tabla,yth_empl_110,"Países, comunidades",anual
+empleo,"Tasa de paro según los estudios",Eurostat,tabla,lfst_r_lfu3rt,"Países, comunidades",anual
+empleo,"Jóvenes que ni estudian ni trabajan",Eurostat,tabla,edat_lfse_20,Países,anual
+empleo,"Trabajo a tiempo parcial y contratos temporales",Eurostat,tabla,lfsi_pt_a,Países,anual
+precios,"IPC: índice y variación, general y por grupos de gasto",INE,tabla,76136,"España, comunidades",mensual
+precios,"Inflación (IPC), mensual y anual",INE,tabla,76143,"España, provincias",mensual
+precios,"Inflación (IPC) desde 1961",INE,tabla,76134,España,mensual
+precios,"IPC sin energía ni alimentos frescos (subyacente) y otros grupos especiales",INE,tabla,76106,España,mensual
+precios,"Inflación (IPC) en un año",INE,serie,IPC290750,España,mensual
+precios,"Precio del petróleo en dólares, en índice",Banco de España,serie,D_1NEAD840,Mundo,mensual
+precios,"Inflación armonizada (IPCA), por tipo de gasto",Eurostat,tabla,prc_hicp_minr,Países,mensual
+precios,"Inflación armonizada (IPCA), media del año",Eurostat,tabla,tec00118,Países,anual
+precios,"Lo cara que es la vida en cada país (UE = 100)",Eurostat,tabla,tec00120,Países,anual
+salarios,"Salario medio al mes, por sexo",INE,tabla,82455,"España, comunidades",anual
+salarios,"Salario medio al mes, por sexo y rama de actividad",INE,tabla,82456,España,anual
+salarios,"Base media de cotización al mes, por sexo. Se queda corta en los sueldos altos",Seguridad Social,tabla,rg05,"España, provincias",mensual
+salarios,"Base media de cotización al mes, por sexo y edad",Seguridad Social,tabla,rg01,España,mensual
+salarios,"Base media de los autónomos, por sexo. No es lo que ganan",Seguridad Social,tabla,reta04,"España, provincias",mensual
+salarios,"Salario anual medio, mediano y percentiles, por sexo",INE,tabla,28191,"España, comunidades",anual
+salarios,"Salario anual medio por sexo y ocupación",INE,tabla,28186,España,anual
+salarios,"Trabajadores que ganan una, dos o más veces el salario mínimo",INE,tabla,28182,España,anual
+salarios,"Lo que cuesta un trabajador a la empresa, y qué parte es salario",INE,tabla,6061,"España, comunidades",trimestral
+salarios,"Salario mínimo (SMI), en euros al mes",Banco de España,serie,D_1LK00510,España,mensual
+salarios,"Subida salarial pactada en los convenios",Banco de España,serie,DCC_M.VS.TOT.TOT._Z.PME.25000.N,España,mensual
+salarios,"Salario mínimo, en euros al mes",Eurostat,tabla,earn_mw_cur,Países,dos veces al año
+salarios,"Salario neto anual, según la situación familiar",Eurostat,tabla,earn_nt_net,Países,anual
+salarios,"Brecha salarial entre hombres y mujeres",Eurostat,tabla,sdg_05_20,Países,anual
+salarios,"Porcentaje de trabajadores con salarios bajos",Eurostat,tabla,earn_ses_pub1s,Países,cada cuatro años
+poblacion,"Habitantes por sexo y edad, desde 1971",INE,tabla,56934,España,trimestral
+poblacion,"Habitantes por sexo, edad y nacionalidad",INE,tabla,59587,"España, comunidades",trimestral
+poblacion,"Habitantes por sexo, edad y nacionalidad",INE,tabla,59591,"España, provincias",trimestral
+poblacion,"Habitantes de los municipios: una tabla por provincia",INE,tablas,DPOP,Municipios,anual
+poblacion,"Habitantes que habrá en los próximos 50 años, por sexo y edad",INE,tabla,36643,España,anual
+poblacion,"Hijos por mujer, según su nacionalidad",INE,tabla,67226,"España, comunidades",anual
+poblacion,"Nacimientos por cada mil habitantes",INE,tabla,1470,"España, provincias",anual
+poblacion,"Esperanza de vida al nacer, por sexo",INE,tabla,77117,Provincias,anual
+poblacion,"Muertes según su causa, por sexo",INE,tabla,73035,"España, provincias",anual
+poblacion,"Inmigrantes que llegan del extranjero, de las tres nacionalidades principales",INE,tabla,59020,Provincias,trimestral
+poblacion,"Diferencia entre los que llegan y los que se van, por mil habitantes",INE,tabla,61771,"España, provincias",anual
+poblacion,"Edad media de la población, por sexo",INE,tabla,77157,"España, provincias",anual
+poblacion,"Habitantes por sexo y edad",Eurostat,tabla,demo_r_d2jan,"Países, comunidades",anual
+poblacion,"Hijos por mujer y edad media al tenerlos",Eurostat,tabla,demo_r_find2,"Países, comunidades",anual
+poblacion,"Esperanza de vida por sexo y edad",Eurostat,tabla,demo_r_mlifexp,"Países, comunidades",anual
+poblacion,"Porcentaje de mayores, edad mediana y otros indicadores",Eurostat,tabla,demo_pjanind,Países,anual

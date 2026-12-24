@@ -1,0 +1,37 @@
+﻿NIVEL_TERRITORIAL;COD_CCAA;NOM_CCAA;COD_PROV;NOM_PROV;ANIO;TRIMESTRE;TRAMO_POBLACION;PRECIO_MEDIO_SUELO_EUR_M2
+NACIONAL;00;TOTAL NACIONAL;00;TOTAL NACIONAL;2026;2;General;207,76
+NACIONAL;00;TOTAL NACIONAL;00;TOTAL NACIONAL;2026;2;Mayor 50000 hab;430,63
+NACIONAL;00;TOTAL NACIONAL;00;TOTAL NACIONAL;2026;2;Entre 1000 y 5000 hab;105,06
+NACIONAL;00;TOTAL NACIONAL;00;TOTAL NACIONAL;2026;2;Entre 5000 y 10000 hab;173,53
+NACIONAL;00;TOTAL NACIONAL;00;TOTAL NACIONAL;2026;2;Menor de 1000 hab;82,04
+NACIONAL;00;TOTAL NACIONAL;00;TOTAL NACIONAL;2026;2;Entre 10000 y 50000 hab;232,68
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Menor de 1000 hab;122,52
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Menor de 1000 hab;122,52
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Entre 5000 y 10000 hab;604,92
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Entre 5000 y 10000 hab;604,92
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Entre 10000 y 50000 hab;365,04
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Entre 10000 y 50000 hab;365,04
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Entre 1000 y 5000 hab;130,02
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Entre 1000 y 5000 hab;130,02
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;General;233,56
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;General;233,56
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Menor de 1000 hab;122,52
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Menor de 1000 hab;122,52
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Entre 1000 y 5000 hab;130,02
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Entre 1000 y 5000 hab;130,02
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Entre 5000 y 10000 hab;604,92
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Entre 5000 y 10000 hab;604,92
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Entre 10000 y 50000 hab;365,04
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Entre 10000 y 50000 hab;365,04
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;General;233,56
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;General;233,56
+CCAA;;Ceuta y Melilla;;;2026;2;Entre 5000 y 10000 hab;.
+CCAA;;Ceuta y Melilla;;;2026;2;Entre 10000 y 50000 hab;.
+CCAA;;Ceuta y Melilla;;;2026;2;Entre 1000 y 5000 hab;.
+CCAA;;Ceuta y Melilla;;;2026;2;Menor de 1000 hab;.
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Mayor 50000 hab;n.s.
+CCAA;15;Navarra, Comunidad Foral de;;;2026;2;Mayor 50000 hab;n.s.
+CCAA;;Ceuta y Melilla;;;2026;2;Mayor 50000 hab;n.s.
+CCAA;;Ceuta y Melilla;;;2026;2;General;n.s.
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Mayor 50000 hab;n.s.
+PROVINCIA;15;Navarra, Comunidad Foral de;31;Navarra;2026;2;Mayor 50000 hab;n.s.
