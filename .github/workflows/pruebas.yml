@@ -19,8 +19,8 @@ jobs:
           - {python: "3.10", extras: "dev"}
           - {python: "3.13", extras: "dev,mapas"}
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
           cache: pip

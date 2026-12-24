@@ -17,17 +17,14 @@ concurrency:
   group: pages
 
 jobs:
-  publicar:
+  preparar:
     # Solo desde el repositorio público: en una copia no hay dónde publicarla
     if: github.repository == 'uveictor/datos-publicos' && !github.event.repository.private
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - run: pip install .
@@ -35,5 +32,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: web/_sitio
+
+  # Aparte, para poder repetir solo esto si falla
+  publicar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
       - id: pages
         uses: actions/deploy-pages@v5
